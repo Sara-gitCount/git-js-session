@@ -1,0 +1,39 @@
+/* פרטי המשתמש שם, כתובת וכו */
+label[class] {
+    color: cadetblue;  /* תכלת */
+}
+/* פרטי המשתמש שם, כתובת וכו */
+input[type="text"] {
+    border: 1px solid blue;  /* כחול */
+    color: #32be0f;  /* ירוק */
+}
+/* סיסמאות */
+input[type="password"] {
+    border: 1px solid blue;  /* כחול */
+}
+form{
+    margin-bottom: 10%;
+}
+.uri{
+    position: absolute;
+    height: 100vh;
+    width: 100vw;
+    opacity: 30%;
+    z-index: -1;
+}
+body{
+    position: relative;
+}
+
+ /*יש לבדוק מדוע העמוד לא מתגלגל
+ איך מגדילים את הכתב באופן רספונסיבי*/
+ @media(max-width: 768px){
+    form{
+        margin-bottom: 22%;
+    }
+ }
+ @media(max-width: 320px){
+    form{
+        margin-bottom: 80%;
+    }
+ }

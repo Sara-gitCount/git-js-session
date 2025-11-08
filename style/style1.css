@@ -1,0 +1,177 @@
+/* רשימה */
+.u {
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+/* רשימת ערים */
+section{
+    font-size: x-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(4, 112, 180);  /* תכלת */
+}
+.tooltip1 {
+    position: relative;
+}
+
+.ashdod {
+    display: none;
+    position: absolute;
+
+}
+
+.tooltip1:hover .ashdod {
+    display: block;
+    background-color: rgb(109, 227, 248);  /* תכלת */
+    border-radius: 7PX;
+    padding: 0.05%;
+    right: 12vh;
+    bottom: 0.1px;
+}
+
+.tooltip {
+    position: relative;
+}
+
+.betar {
+    display: none;
+    position: absolute;
+}
+
+.tooltip:hover .betar {
+    display: block;
+    background-color: rgb(109, 227, 248);  /* תכלת */
+    border-radius: 7PX;
+    padding: 0.05%;
+    right: 10vh;
+    bottom: 0.1px;
+}
+ 
+
+.tooltip2 {
+    position: relative;
+}
+
+.bet-shemesh {
+    display: none;
+    position: absolute;
+}
+
+.tooltip2:hover .bet-shemesh {
+    display: block;
+    background-color: rgb(109, 227, 248);  /* תכלת */
+    border-radius: 7PX;
+    padding: 0.05%;
+    right: 18vh;
+    bottom: 0.1px;
+}
+
+.tooltip3 {
+    position: relative;
+}
+
+.beni-brak {
+    display: none;
+    position: absolute;
+}
+
+.tooltip3:hover .beni-brak {
+    display: block;
+    background-color: rgb(109, 227, 248);  /* תכלת */
+    border-radius: 7PX;
+    padding: 0.05%;
+    right: 15vh;
+    bottom: 0.1px;
+}
+
+.tooltip4 {
+    position: relative;
+}
+
+.givat-shaul {
+    display: none;
+    position: absolute;
+}
+
+.tooltip4:hover .givat-shaul {
+    display: block;
+    background-color: rgb(109, 227, 248);  /* תכלת */
+    border-radius: 7PX;
+    padding: 0.05%;
+    right: 20vh;
+    bottom: 0.1px;
+}
+
+.tooltip5 {
+    position: relative;
+}
+
+.jerusalem {
+    display: none;
+    position: absolute;
+}
+
+.tooltip5:hover .jerusalem {
+    display: block;
+    background-color: rgb(109, 227, 248);  /* תכלת */
+    border-radius: 7PX;
+    padding: 0.05%;
+    right: 15vh;
+    bottom: 0.1px;
+}
+
+.tooltip6 {
+    position: relative;
+}
+
+.modiein {
+    display: none;
+    position: absolute;
+}
+
+.tooltip6:hover .modiein {
+    display: block;
+    background-color: rgb(109, 227, 248);  /* תכלת */
+    border-radius: 7PX;
+    padding: 0.05%;
+    right: 25vh;
+    bottom: 0.1px;
+}
+
+.tooltip7 {
+    position: relative;
+}
+
+.petach {
+    display: none;
+    position: absolute;
+}
+
+.tooltip7:hover .petach {
+    display: block;
+    background-color: rgb(109, 227, 248);  /* תכלת */
+    border-radius: 7PX;
+    padding: 0.05%;
+    right: 22vh;
+    bottom: 0.1px;
+}
+   @media (max-width: 768px){
+    .u{
+         font-size: x-large;
+     }
+  }  
+  @media (max-width: 320px){
+    .u{
+        font-size: xx-large;
+        
+     }
+    }
+    .uri{
+        position: absolute;
+        height: 100vh;
+        width: 100vw;
+        opacity: 30%;
+    }
+    body{
+        position: relative;
+    }
+    

@@ -1,0 +1,132 @@
+/* רשימת מוצרים */
+.dropdown {
+    position: relative;
+}
+
+.dropcon {
+    position: absolute;
+    display: none;
+    height: 25%;
+    width: 10%;
+    color: white;
+    border-radius: 5%;
+    background-color: blue;
+    background: radial-gradient(blue, #6aabf6);
+}
+
+#dropa:hover .dropcon{
+        display: block;
+        background-color: rgb(18, 71, 132); /* כחול */
+        width: 13%;
+        height: 35%;
+        border-radius: 5%;
+        /* background-color: blue; */
+        background: radial-gradient(blue, #6aabf6);
+        /* bottom: 1%;
+        right: 60%; */
+        margin: 0%;
+        padding: 1%;
+        text-align: right;
+        /* border-radius: 10px; */
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-size: large; 
+}
+/* לוגו */
+#i {
+    width: 20%;
+    height: 20%;
+    margin-top: 8vh;
+    margin-bottom: 15vh;
+    margin-right: 40%;
+}
+/* אנימצית פיצה */
+/* .pizza {
+    z-index: 1;
+    position: fixed;
+    bottom: 15px;
+    margin-left: 40%;
+    animation: animation-pizza 8s linear infinite;
+}
+
+@keyframes animation-pizza {
+    0% {
+        border: 1px cornflowerblue solid;  /* תכלת */
+        /* border-radius: 100%;
+    }
+
+    50% {
+        transform: rotate(180deg) scale(1.7);
+        border: 5px cornflowerblue solid;  /* תכלת */
+        /* border-radius: 100%;
+        padding: 0%;
+
+    }
+
+    100% {
+        transform: scale(1);
+        transform: rotate(360deg);
+        border: 1px cornflowerblue solid;  /* תכלת */
+        /* border-radius: 100%;
+    }
+}    */
+
+@media (max-width: 768px) {
+    #i {
+        height: 120%;
+    }
+}
+
+@media (max-width: 320px) {
+    #i {
+        height: 130%;
+    }
+}
+.pizza{
+    position: relative;
+    width: 207vh;
+height: 70vh;
+overflow: hidden;
+border-radius: 10px;
+box-shadow: 0 4px 8px rgba(0 0 0 0.2);
+margin-top: -15.5%;
+z-index: -1;
+}
+.pizza img{
+    position: absolute;
+    width: 100%;
+height: 100%;
+top: 0;
+opacity: 0;
+left: 0;
+animation: pizza 20s infinite;
+}
+.pizza img:nth-child(1){
+    animation-delay: 0s;
+}
+.pizza img:nth-child(2){
+    animation-delay: 4s;
+}
+.pizza img:nth-child(3){
+    animation-delay: 8s;
+}
+.pizza img:nth-child(4){
+    animation-delay: 12s;
+}
+.pizza img:nth-child(5){
+    animation-delay: 16s;
+}
+@keyframes pizza {
+    0%{
+      opacity: 0;
+    }
+    25%{
+        opacity: 1;
+        transform: scale(1.18);
+      }
+      50%{
+        opacity: 0;
+      }
+      100%{
+        opacity: 0;
+      }
+}

@@ -1,0 +1,161 @@
+
+/* הכותרת של הדף */
+.h { 
+    color: rgb(255, 255, 255);
+    padding: 10%, 5%, 1%, 20%;
+    gap: 2%;
+}
+ /* קישורים לדפים */
+nav {
+    background-color: rgb(109 173 248);
+    padding: 1%;
+    border-radius: 10px;
+    margin-top: 0.5%;
+    display: flex;
+    justify-content: center;
+    gap: 2%;
+}
+
+h1 {
+    color: #ffffff; 
+    background-color: rgb(4, 112, 180);
+    text-align: center;
+    height: 14vh;
+    border-radius: 15px;
+    padding: 2vh;
+    align-content: center;
+    margin-bottom: 0.1%;
+    background: linear-gradient(135deg, white, rgb(4, 112, 180),rgb(109 173 248),white);
+    animation: gradientShift 15s ease infinite;
+    background-size: 300% 300%;
+}
+
+/* תחתית העמוד כל הזכויות...  */
+#shamur {
+    margin-top: 30%;
+    position: fixed;
+    background: linear-gradient(135deg,  white, rgb(4, 112, 180),rgb(109 173 248),white);
+    animation: gradientShift 15s ease infinite;
+    background-size: 300% 300%;
+    height: 14vh;
+    width: 98%;
+    padding-top: 2vh;
+    margin-bottom: 0vh;
+    color: #fafafa;
+    border-radius: 15px;
+    bottom: 1%
+}
+@keyframes gradientShift {
+    0% {
+      background-position: 0% 50%;
+    }
+    75% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  } 
+
+/* קישורים */
+a:hover,
+a:active,
+a:focus {
+    color: rgb(58, 3, 255);
+    text-decoration: underline;
+}
+
+h2 {
+    font-size: xx-large;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* צאט */
+.aaaa {
+    position: sticky;
+    bottom: 16vh;
+    display: flex;
+    justify-content: left;
+    margin-left: 1vw;
+
+
+}
+
+@media (max-width: 768px) {
+
+    h1,
+    #shamur {
+        height: 17vh;
+        font-size: larger;
+    }
+    .uri{
+        width: 100%;
+        height: 100%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        font-size: large;
+    }
+
+    #shamur {
+        width: 93%;
+    }
+}
+
+@media (max-width: 320px) {
+
+    h1,
+    #shamur {
+        height: 20vh;
+        font-size: larger;
+    }
+    .uri{
+        width: 100%;
+        height: 100%;
+    }
+    nav {
+        flex-wrap: wrap;
+        font-size: large;
+    }
+
+    #shamur {
+        width: 93%;
+    }
+    nav{
+gap: 4%;
+    }
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropcon {
+    position: absolute;
+    display: none;
+    height: 25%;
+    width: 10%;
+    color: white;
+    border-radius: 5%;
+    background-color: blue;
+    background: radial-gradient(blue, #6aabf6);
+}
+
+#dropa:hover .dropcon{
+        display: block;
+        background-color: rgb(18, 71, 132); /* כחול */
+        width: 13%;
+        height: 35%;
+        border-radius: 5%;
+        /* background-color: blue; */
+        background: radial-gradient(blue, #6aabf6);
+        /* bottom: 1%;
+        right: 60%; */
+        margin: 0%;
+        padding: 1%;
+        text-align: right;
+        /* border-radius: 10px; */
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-size: large;
+/* לעשות רווח בין הקישורים */}

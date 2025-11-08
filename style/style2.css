@@ -1,0 +1,66 @@
+
+/* מוצרים */
+.w {
+    border: solid rgb(4, 112, 180) 5px;  /* תכלת */
+    margin: 1%;
+    width: 21.5%;
+    height: 60%;
+    text-align: center;
+    margin-bottom:2%;
+}
+.w:hover {
+transition: 1s;
+    transform: scale(1.05);
+}
+
+ /* של כל המוצרים div  */
+#k {
+     display: inline-flex; 
+    height: 50%;
+    width: 100%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    flex-wrap: wrap;
+    margin-bottom: 15vh;
+}
+
+/* תמונות של המוצרים */
+.im1 {
+    width: 100%;
+}
+
+/* מספר מוצר */
+h3 {
+    background-color: rgb(122, 124, 123);  /* אפור */
+    text-align: center;
+    /* height: 20px; */
+    padding: 8%;
+}
+/* תמונות */
+img {
+    width: 100vw;
+    height:40vh;
+}
+/* img[src=".jpg"] {
+    border: 2px solid black;
+} */
+@media (max-width: 768px){
+    #k{
+         flex-wrap: wrap;
+         width: 100%;
+     }
+     .w{
+        width: 42.5%;
+     }
+  }  
+  @media (max-width: 320px){
+    .w{
+         width: 95%;
+     }
+     #k{
+        margin-bottom: 2%;
+     }
+     
+  } 
+ /*לסדר את התמונה
+ יש לו בעיה בקישורים למעלה
